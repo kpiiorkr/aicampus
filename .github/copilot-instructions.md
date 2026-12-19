@@ -11,5 +11,5 @@ KPII가 운영하는 교육 모집 랜딩페이지 모음이다. 주소는 `http
 - 이미지와 CSS는 원본 CDN을 그대로 참조한다. 저장소로 복사하지 않는다.
 - 추적 스크립트(GA, GTM, Clarity, Facebook, Hackle, 채널톡)는 넣지 않는다.
 - 로그인·회원가입 화면은 없다. 모든 신청은 구글 설문지로 간다.
-- 루트 `index.html`은 https://aikdt.kpii.or.kr/ 로 보내는 리다이렉트 페이지다. 과정 페이지가 아니다.
+- 루트 `index.html`은 https://kpii.or.kr/ 로 보내는 리다이렉트 페이지다. 과정 페이지가 아니다.
 - 도메인은 루트의 `CNAME` 파일 한 줄이다.
