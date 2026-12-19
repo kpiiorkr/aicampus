@@ -1,6 +1,7 @@
 # aicampus.kpii.or.kr
 
 KPII 교육 모집 랜딩페이지 모음. 폴더 하나 = 과정 하나 (`업체_교육`, 기수 없음).
+루트(`aicampus.kpii.or.kr/`) 접속은 https://aikdt.kpii.or.kr/ 로 리다이렉트된다.
 
 | 과정 | 주소 |
 |---|---|
